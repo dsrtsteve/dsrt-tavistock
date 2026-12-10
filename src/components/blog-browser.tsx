@@ -45,7 +45,15 @@ export function BlogBrowser({ posts }: { posts: BlogPost[] }) {
                   unoptimized
                   width={1600}
                   height={1067}
-                  src={mediaUrl(post.cover_path)}
+                  src={mediaUrl(
+                    post.cover_path,
+                    Number(year) === currentYear &&
+                      index === 0 &&
+                      !query &&
+                      category === "All stories"
+                      ? undefined
+                      : "card",
+                  )}
                   alt={post.cover_alt ?? ""}
                 />
               ) : (

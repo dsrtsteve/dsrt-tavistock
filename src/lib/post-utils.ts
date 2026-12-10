@@ -13,7 +13,11 @@ export const postDate = (date: string) =>
     year: "numeric",
     timeZone: "UTC",
   }).format(new Date(date));
-export const mediaUrl = (path: string) => `/media/${encodeURIComponent(path)}`;
+export const mediaUrl = (
+  path: string,
+  variant?: "callout" | "card",
+) =>
+  `/media/${encodeURIComponent(path)}${variant ? `?variant=${variant}` : ""}`;
 export const readingMinutes = (body: string) =>
   Math.max(1, Math.ceil(body.trim().split(/\s+/).length / 200));
 export const slugify = (value: string) =>

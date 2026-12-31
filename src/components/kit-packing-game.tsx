@@ -16,6 +16,7 @@ import {
   Speaker,
   Flame
 } from "lucide-react";
+import { pageview } from "@vercel/analytics";
 
 const kit = [
   { id: "waterproof", name: "Waterproof jacket", Icon: CloudRain, essential: true },
@@ -70,7 +71,10 @@ export function KitPackingGame() {
           <span className="eyebrow"><span className="eyebrow-line" /> A LITTLE MOORLAND CHALLENGE</span>
           <h2>Can you pack<br />for the moor?</h2>
           <p>Pick the right kit for a day out on Dartmoor. Tap to pack, then see how you did.</p>
-          <button className="button button-red kit-play-button" type="button" onClick={() => dialog.current?.showModal()}>
+          <button className="button button-red kit-play-button" type="button" onClick={() => {
+            dialog.current?.showModal();
+            pageview({ path: "/games/kit-packing" });
+          }}>
             Play the packing game <ArrowUpRight size={18} />
           </button>
         </div>

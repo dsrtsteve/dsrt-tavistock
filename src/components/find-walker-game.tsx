@@ -2,6 +2,7 @@
 
 import { useRef, useState } from "react";
 import { ArrowUpRight, Footprints, MapPin, RotateCcw, X } from "lucide-react";
+import { pageview } from "@vercel/analytics";
 
 const rows = ["A", "B", "C"];
 const columns = ["1", "2", "3"];
@@ -36,7 +37,10 @@ export function FindWalkerGame() {
           <span className="eyebrow"><span className="eyebrow-line" /> PUT YOUR SEARCH EYE TO THE TEST</span>
           <h2>Can you find<br />the walker?</h2>
           <p>Read the clues, scan a moorland map and choose the search area you’d check first.</p>
-          <button className="button button-red" type="button" onClick={() => dialog.current?.showModal()}>
+          <button className="button button-red" type="button" onClick={() => {
+            dialog.current?.showModal();
+            pageview({ path: "/games/find-the-walker" });
+          }}>
             Play Find the Walker <ArrowUpRight size={18} />
           </button>
         </div>

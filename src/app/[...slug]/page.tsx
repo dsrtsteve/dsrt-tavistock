@@ -541,18 +541,16 @@ export default async function ContentPage({ params }: Props) {
         />
         <section className="site-container section-space content-grid">
           <div className="prose">
-            <h2>One moor. A shared adventure.</h2>
+            <h2>11 Tors Challenge 2027 - Celebrating 10 Years!</h2>
             <p>
               The 11 Tors Challenge is a community-driven walking event across the
               striking landscape of Dartmoor, organised and run by us, the volunteers
               of Dartmoor Search and Rescue Team Tavistock.
             </p>
             <p>
-              This is a self navigated walk is designed to be inclusive and enjoyable for
-              all levels of walkers, from families to seasoned adventurers. The event
-              offers a chance to explore some of the moor’s most beautiful and remote
-              areas in a safe, well-supported environment. A choice of routes covering
-              varying distances means everyone can take up the challenge.  
+              Designed to be inclusive and enjoyable for all levels of walkers, from families 
+              to seasoned adventurers, the event offers a chance to explore some of the moor's 
+              most beautiful and remote areas in a safe, well-supported environment.
             </p>
             <p>
               It’s more than just a walk—it's a celebration of Dartmoor, a fundraiser 
@@ -560,35 +558,260 @@ export default async function ContentPage({ params }: Props) {
               iconic wild spaces.
             </p>
             <p>
-              Remember, as is always the case when heading out for a day on Dartmoor, you
-              will need to bring the essentials for an adventure. Some navigation tools, 
-              warm clothing, snacks and a drink, and some good waterproofs!
+              <b>2027 marks 10 years of the 11 Tors Challenge!</b> To celebrate this milestone, 
+              we're introducing a brand-new route, giving participants even more opportunities 
+              to take on a Dartmoor adventure.
+            </p>
+            <h3>This year&apos;s distances</h3>
+            <ul>
+              <li>
+                <b>The Main Challenge</b> - approximately 11 miles
+              </li>
+              <li>
+                <b>The Mini Challenge</b> - approximately 6.5 miles, ideal for
+                families and those looking for a shorter challenge.
+              </li>
+              <li>
+                <b>The Midi Challenge</b> - approximately 8.5 miles. NEW FOR
+                2027!
+              </li>
+              <li>
+                <b>The Mega Challenge</b> - approximately 16 miles, for the more
+                experienced adventurers. Please consider the cut off time of
+                16:30 before booking!
+              </li>
+            </ul>
+            <p>
+              This year&apos;s entry price also includes a £2 donation per
+              person to the Donate for Dartmoor fund, which helps Dartmoor
+              National Park maintain the stunning landscape we all enjoy!
+            </p>
+            <ul>
+              <li>£19 per adult</li>
+              <li>
+                £9 per child (under 18s must register with an over-18 in their
+                group).
+              </li>
+            </ul>
+            <h3>Fundraising - Walk for Free!</h3>
+            <p>
+              Want to make an even bigger difference? We&apos;re challenging
+              participants to raise sponsorship of{" "}
+              <b>twice the cost of their entry fee</b> for Dartmoor Search &amp;
+              Rescue Team Tavistock on JustGiving using the link below. Ensure
+              your fundraiser states your name and &quot;11 Tors 2027&quot;.{" "}
+              <a
+                href="https://www.justgiving.com/charity/dartmooresearchandrescue"
+                target="_blank"
+                rel="noreferrer"
+              >
+                https://www.justgiving.com/charity/dartmooresearchandrescue
+              </a>
             </p>
             <p>
-              The 2026 event on 19 September, was a great success raising vital 
-              funds for the team. 
+              As a thank you for your fundraising efforts, if you reach this
+              target and contact us by email at{" "}
+              <a href="mailto:11tors@dsrt-tavistock.org.uk">
+                11tors@dsrt-tavistock.org.uk
+              </a>
+              , we&apos;ll arrange a <b>refund of your entry fee!</b>
             </p>
             <p>
-              Details of our next event will be posted here and on Social Media when we have it confirmed.
+              There is also something extra up for grabs! The participant who
+              raises the most sponsorship will receive the opportunity to{" "}
+              <b>
+                observe a search and rescue training exercise alongside our
+                team
+              </b>
+              , giving a unique insight into the work our volunteers do.
             </p>
-          </div>
-          <aside className="panel">
-            <CalendarDays size={32} strokeWidth={1.5} />
-            <h2>See you on the moor.</h2>
             <p>
-              Ask the 11 Tors team about future challenges and ways to get
-              involved.
+              Every pound raised helps us maintain our equipment, training and
+              operational readiness, ensuring we&apos;re there when people need
+              us most.
+            </p>
+            <p>
+              So why not take on the challenge, raise some money and help
+              support your local search and rescue team?
+            </p>
+            <h3>Registration</h3>
+            <p>
+              Register online through the link below. Numbers are limited, so we
+              recommend booking early. Registration will close on 31st August
+              2027 or earlier if we reach capacity.
+            </p>
+            <p>
+              There will be staggered start times to help spread out
+              participants, both on arrival in Princetown and along the routes.
+              Please make a note of your allocated start time.
+            </p>
+            <p>
+              Entries can be booked through TicketSource. To book, please click
+              the link below:
             </p>
             <a
-              href="mailto:11tors@dsrt-tavistock.org.uk?subject=Future%2011%20Tors%20Challenge%20enquiry"
-              className="button button-red"
+              href="https://www.ticketsource.co.uk/dsrt-tavistock"
+              target="_blank"
+              rel="noreferrer"
+              className="button button-red mb-6"
             >
-              Contact the event team <ArrowUpRight size={17} />
+              Book now <ArrowUpRight size={17} />
             </a>
-            <p className="panel-note">
-              2026 event date has passed. No future registration is currently available.
+            <p>
+              If you have any questions or need help with anything, please
+              don&apos;t hesitate to contact our team by email at{" "}
+              <a href="mailto:11tors@dsrt-tavistock.org.uk">
+                11tors@dsrt-tavistock.org.uk
+              </a>
+              .
             </p>
-          </aside>
+            <p><i>All routes cover rough terrain and are therefore unsuitable for pushchairs. 
+              A basic level of navigation will be required to make your way around the checkpoints.</i>
+            </p>
+            <details className="terms-details">
+              <summary>View the terms and conditions</summary>
+              <ol>
+                <li>
+                  Entry donations for your chosen event are non-refundable.
+                </li>
+                <li>
+                  All participants under 18 must have an accompanying
+                  participant over 18 in their group, unless prior agreement
+                  has been obtained from the organisers.
+                </li>
+                <li>
+                  A mobile phone number will be required for use on the day,
+                  allowing the organisers to contact participants in case of an
+                  emergency. This information will not be stored after the
+                  event.
+                </li>
+                <li>
+                  The event is challenging and includes off-road sections and
+                  unpredictable weather. Participants are responsible for
+                  ensuring they are physically fit enough and adequately
+                  prepared, including carrying the appropriate equipment. We
+                  recommend referring to the{" "}
+                  <a
+                    href="https://www.adventuresmart.uk/hill-walking-kit-list/"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    AdventureSmart hill walking kit list
+                  </a>
+                  .
+                </li>
+                <li>
+                  Due to the terrain, buggies, rollerblades and wheelchairs are
+                  unfortunately not permitted.
+                </li>
+                <li>
+                  All participants confirm that they are happy for their names,
+                  photographs and any footage taken during their participation
+                  to be used to publicise the event in future years on our
+                  social media channels and website.
+                </li>
+                <li>
+                  Registration will close on 31 August 2027, or earlier if all
+                  available spaces are filled.
+                </li>
+                <li>
+                  The event will take place on{" "}
+                  <b>Saturday 18th September 2027</b>, with staggered start
+                  times beginning at <b>Princetown Community Centre</b>.
+                </li>
+                <li>
+                  There will be a cut-off time of 16:30. Each checkpoint will
+                  have its own cut-off time, ensuring participants can complete
+                  their chosen route by 16:30. If you reach a checkpoint after
+                  its designated cut-off time, you will have two options:
+                  <ul>
+                    <li>
+                      DSRT personnel will assist in directing you along the
+                      quickest route back to the event base at Princetown.
+                    </li>
+                    <li>
+                      You may continue your route, but will no longer be
+                      participating as part of the official DSRT Tavistock 11
+                      Tors Challenge event.
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  Well-behaved dogs are permitted. Participants are responsible
+                  for their dogs at all times and must ensure they remain under
+                  control.
+                </li>
+                <li>
+                  Event officials reserve the right to delay, cancel or suspend
+                  the event in accordance with emergency protocols, including in
+                  response to severe weather warnings.
+                </li>
+              </ol>
+              <p>The weather warning procedure is as follows:</p>
+              <ul>
+                <li>
+                  <b>Yellow weather warning:</b> Participants will be emailed
+                  and advised to ensure they have adequate protection, such as
+                  waterproof clothing, warm layers and sun protection.
+                </li>
+                <li>
+                  <b>Amber weather warning:</b> The Mega route will be
+                  cancelled. A decision will be made on whether to alter or
+                  reduce the distances of the remaining routes. Mega
+                  participants will be contacted by email and telephone, and
+                  updates will be shared on social media.
+                </li>
+                <li>
+                  <b>Red weather warning:</b> All routes will be cancelled.
+                  Participants will be emailed and the cancellation will be
+                  shared on social media. Event officials will also be present
+                  at the event start point on the day to inform any
+                  participants who arrive.
+                </li>
+              </ul>
+            </details>
+          </div>
+          <div className="self-start">
+            <aside className="panel">
+              <CalendarDays size={32} strokeWidth={1.5} />
+              <h2>See you on the moor.</h2>
+              <p>
+                The 11 Tors Challenge 2027 is on Saturday the 18th of September and tickets are available now! 
+                Book now or contact us if you have any questions!
+              </p>
+              <div className="flex flex-wrap gap-x-4">
+                <a
+                  href="https://www.ticketsource.co.uk/dsrt-tavistock"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="button button-red"
+                >
+                  Book now <ArrowUpRight size={17} />
+                </a>
+                <a
+                  href="mailto:11tors@dsrt-tavistock.org.uk?subject=Future%2011%20Tors%20Challenge%20enquiry"
+                  className="button button-red"
+                >
+                  Contact the event team <ArrowUpRight size={17} />
+                </a>
+              </div>
+              <p className="panel-note">
+                11 Tors challenge 2027 is open for booking.
+              </p>
+            </aside>
+            <div className="prose mt-10">
+              <h2>Route Maps</h2>
+            </div>
+            <SkillGallery
+              label="11 Tors Challenge 2027 route maps"
+              photos={[
+                { src: "/images/11tors/mini-route.jpg", alt: "Mini Challenge route map (approx. 6.5 miles)", width: 1200, height: 900 },
+                { src: "/images/11tors/midi-route.jpg", alt: "Midi Challenge route map (approx. 8.5 miles)", width: 1200, height: 900 },
+                { src: "/images/11tors/main-route.jpg", alt: "Main Challenge route map (approx. 11 miles)", width: 1200, height: 900 },
+                { src: "/images/11tors/mega-route.jpg", alt: "Mega Challenge route map (approx. 16 miles)", width: 1200, height: 900 },
+              ]}
+            />
+          </div>
         </section>
         <SupportBanner />
       </>

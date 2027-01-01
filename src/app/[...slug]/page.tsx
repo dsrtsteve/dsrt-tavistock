@@ -31,7 +31,6 @@ import {
   donationUrl,
   joinUsContent,
   skills,
-  sourceUrl,
   supportersTeamContent,
 } from "@/lib/content";
 
@@ -897,8 +896,10 @@ export default async function ContentPage({ params }: Props) {
             The journal stores stories and photographs in Supabase. Team
             administrators sign in using Supabase Auth; necessary session
             cookies keep them signed in. Draft stories and draft photos are
-            restricted to authorised admins. This preview uses no analytics or
-            marketing cookies. Searches run in your browser. Email links open
+            restricted to authorised admins. We use Vercel Web Analytics to
+            count page visits and how often our games are played. It does not
+            use cookies or identify you personally, and we use no marketing
+            cookies. Searches run in your browser. Email links open
             your email application; donation and sharing links take you to the
             relevant provider, where their privacy policies apply.
           </p>

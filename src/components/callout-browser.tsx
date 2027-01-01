@@ -132,7 +132,7 @@ export function CalloutBrowser({ posts }: { posts: BlogPost[] }) {
                               {item.cover_path ? (
                                 <Image
                                   unoptimized
-                                  src={mediaUrl(item.cover_path)}
+                                  src={mediaUrl(item.cover_path, "callout")}
                                   alt={item.cover_alt ?? ""}
                                   fill
                                   sizes="(max-width: 767px) 56px, 112px"

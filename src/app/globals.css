@@ -1663,6 +1663,45 @@ h2 {
 .prose .button {
   margin-top: 10px;
 }
+.prose ol {
+  padding-left: 20px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.9;
+  list-style-type: decimal;
+  margin-bottom: 26px;
+}
+.prose li > ul {
+  margin: 10px 0 0;
+}
+.terms-details {
+  border-block: 1px solid var(--line);
+}
+.terms-details > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  color: var(--forest);
+  font-size: 16px;
+  font-weight: 550;
+  list-style: none;
+}
+.terms-details > summary::-webkit-details-marker {
+  display: none;
+}
+.terms-details > summary::after {
+  content: "+";
+  color: var(--red);
+  font-size: 22px;
+}
+.terms-details[open] > summary {
+  margin-bottom: 10px;
+}
+.terms-details[open] > summary::after {
+  content: "−";
+}
 .panel {
   background: #eaece3;
   padding: 36px;
@@ -1991,6 +2030,9 @@ h2 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
   margin-top: 42px;
+}
+.prose + .skill-gallery {
+  margin-top: 0;
 }
 .skill-gallery figure {
   min-width: 0;

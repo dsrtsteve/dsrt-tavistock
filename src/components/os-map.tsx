@@ -66,7 +66,7 @@ export function OsMap({
         <h2>{title}</h2>
         {routes.length > 1 ? (
           <div className="flex flex-col gap-1">
-            <label htmlFor={selectId}>Choose a route</label>
+            <label htmlFor={selectId}>Choose your route</label>
             <select
               id={selectId}
               value={route?.gpxUrl ?? ""}

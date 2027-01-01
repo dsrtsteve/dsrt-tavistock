@@ -26,6 +26,7 @@ import {
 } from "@/components/site";
 import { FindWalkerGame } from "@/components/find-walker-game";
 import { SkillGallery } from "@/components/skill-gallery";
+import { OsMap } from "@/components/os-map";
 import {
   aboutContent,
   donationUrl,
@@ -798,19 +799,11 @@ export default async function ContentPage({ params }: Props) {
                 11 Tors challenge 2027 is open for booking.
               </p>
             </aside>
-            <div className="prose mt-10">
-              <h2>Route Maps</h2>
+            <div className="mt-10">
+              <OsMap title="Explore the 11 Tors routes" />
             </div>
-            <SkillGallery
-              label="11 Tors Challenge 2027 route maps"
-              photos={[
-                { src: "/images/11tors/mini-route.jpg", alt: "Mini Challenge route map (approx. 6.5 miles)", width: 1200, height: 900 },
-                { src: "/images/11tors/midi-route.jpg", alt: "Midi Challenge route map (approx. 8.5 miles)", width: 1200, height: 900 },
-                { src: "/images/11tors/main-route.jpg", alt: "Main Challenge route map (approx. 11 miles)", width: 1200, height: 900 },
-                { src: "/images/11tors/mega-route.jpg", alt: "Mega Challenge route map (approx. 16 miles)", width: 1200, height: 900 },
-              ]}
-            />
           </div>
+          
         </section>
         <SupportBanner />
       </>
